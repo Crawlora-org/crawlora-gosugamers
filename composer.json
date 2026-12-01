@@ -1,6 +1,6 @@
 {
   "name": "crawlora/gosugamers",
-  "description": "Crawlora GosuGamers API client with 17 endpoints for esports matches, results, tournaments, games, news, and articles",
+  "description": "PHP client for Crawlora's hosted GosuGamers API. Access esports matches, results, tournaments, games, news, and articles.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -41,6 +41,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=gosugamers-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-gosugamers",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=gosugamers-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-gosugamers/blob/main/php/README.md"
   }
 }
