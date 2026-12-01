@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-gosugamers"
   spec.version = Crawlora::Gosugamers::VERSION
   spec.summary = "GosuGamers API client for Crawlora (17 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted GosuGamers API. Covers esports matches, results, tournaments, games, news, and articles across 17 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted GosuGamers API. Access esports matches, results, tournaments, games, news, and articles. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

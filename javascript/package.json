@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/gosugamers",
   "version": "0.2.0",
-  "description": "Crawlora GosuGamers API client with 17 endpoints for esports matches, results, tournaments, games, news, and articles",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted GosuGamers API. Access esports matches, results, tournaments, games, news, and articles.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=gosugamers-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-gosugamers/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "gosugamers", "gosugamers-api", "gosugamers-scraper", "gosugamers-data", "gosugamers-esports-matches", "gosugamers-results", "gosugamers-tournaments", "gosugamers-games", "gosugamers-news", "gosugamers-articles"],
